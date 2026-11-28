@@ -5,13 +5,13 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: AutoIOS device packages
-Date: Sat, 28 Nov 2026 10:29:53 UTC
+Date: Sat, 28 Nov 2026 16:31:24 UTC
 MD5Sum:
- 620d2dc51df41b35fce8cbe73c696b82              695 Packages
- 9dae258f8662c58f5173991e88319b17              462 Packages.gz
+ 66fb5479cb7171f1e3901c7030610b67              695 Packages
+ 83b1b8e5fe7077e53642af7f13968405              464 Packages.gz
 SHA1:
- 044234862fefe011073e4a38455d232e6ad36dea              695 Packages
- 009598b78b068c3359d50cb5d75443271b350c65              462 Packages.gz
+ 5dae67cade796f781a44192852cffe6c1d59c276              695 Packages
+ a7a2d5befaf3a2c79fb78821bd68567fd1dceea7              464 Packages.gz
 SHA256:
- d5a618e5cd0dd1198c918f63b7e9f5384ef150732d2bfc0eb3fb99371448d6e0              695 Packages
- ff13e142211a5dd1260b98ab9a04a1fc0754077afe02efa346e7f61422f40d93              462 Packages.gz
+ a988c195e08850954a8242ae102090a76ccef697ac937e11e587fc38f98a48ff              695 Packages
+ 934b3d9db7261e0062ddd0b6ae13a0e08669f413c4ae8e19288f9be4b8feb178              464 Packages.gz

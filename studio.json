@@ -1,15 +1,15 @@
 {
-  "version": "0.2.81",
+  "version": "0.2.82",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.81 \u2014 hub xin fps cao h\u01a1n tile; c\u1ea7n Device 0.4.126 (autoios-vnc-run).",
+  "notes": "Studio 0.2.82 \u2014 farm ch\u1ec9 JPEG (b\u1ecf noVNC \u00f4 l\u01b0\u1edbi); c\u1ea7n Device 0.4.127.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.126",
+  "recommendedDevice": "0.4.127",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "a7636d3ad61c6039c77abfc0fd1e011c059bf7bf9000fbe86bda4f60445d7070",
-    "mac": "9c973449c5f1eb8c69b11fe3f5a2b86352fa21ad11f20b65d15c4d3bb9582088"
+    "win": "0f40096b9969da3bf7ddcda6d4c876a4c65f87400a9492a55444097c28a18a04",
+    "mac": "d5f49d82150b53cbd95469c7071237b4fa5afe6a755e8ef4218837fefcdecd39"
   }
 }
