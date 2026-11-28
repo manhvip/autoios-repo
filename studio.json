@@ -1,15 +1,15 @@
 {
-  "version": "0.2.82",
+  "version": "0.2.83",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.82 \u2014 farm ch\u1ec9 JPEG (b\u1ecf noVNC \u00f4 l\u01b0\u1edbi); c\u1ea7n Device 0.4.127.",
+  "notes": "Studio 0.2.83 \u2014 farm zoom/\u0111\u1ed9 n\u00e9t + sync UX; c\u1ea7n Device 0.4.128 (helper soft-kick).",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.127",
+  "recommendedDevice": "0.4.128",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "0f40096b9969da3bf7ddcda6d4c876a4c65f87400a9492a55444097c28a18a04",
-    "mac": "d5f49d82150b53cbd95469c7071237b4fa5afe6a755e8ef4218837fefcdecd39"
+    "win": "0ee95b01403357c15bdfc972c2bd7bd5fae83a58fc6b8601d8d7aa24e52720a6",
+    "mac": "7e9debc83c605009f7670c9d4076c82296901720d646fe090fd4632b43539e16"
   }
 }
