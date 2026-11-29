@@ -1,9 +1,9 @@
 {
   "version": "0.2.84",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.84 — khuyến nghị Device 0.4.131 (fix Offline sau Sileo).",
+  "notes": "Studio 0.2.84 — khuyến nghị Device 0.4.132 (stream như 0.4.128 + giữ chỉnh FPS).",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.131",
+  "recommendedDevice": "0.4.132",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
