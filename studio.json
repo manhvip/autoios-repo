@@ -1,9 +1,9 @@
 {
   "version": "0.2.84",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.84 \u2014 farm JPEG m\u00e1t h\u01a1n; c\u1ea7n Device 0.4.129.",
+  "notes": "Studio 0.2.84 — farm JPEG mát hơn; khuyến nghị Device 0.4.130 (Sileo upgrade giữ Online).",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.129",
+  "recommendedDevice": "0.4.130",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
