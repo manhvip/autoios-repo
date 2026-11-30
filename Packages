@@ -1,7 +1,7 @@
 Package: com.manhvip.autoios
 Name: Auto Ios
 Depends: firmware (>= 14.0), mobilesubstrate
-Description: Tap via TrollVNC RFB (same as View click). No BKHID/IOHID.
+Description: autoios HTTP :2000 in SpringBoard + bundled TrollVNC View.
 Maintainer: manhvip
 Author: manhvip
 Section: Tweaks
@@ -13,8 +13,7 @@ Architecture: iphoneos-arm64
 Version: 0.4.135
 Installed-Size: 7364
 Filename: debs/com.manhvip.autoios_0.4.135_iphoneos-arm64.deb
-Size: 1945318
-MD5sum: b0622c34595da51821addd3d03922749
-SHA1: 41c7b3190cdaaafed345701abb9805ebd71ddf4e
-SHA256: 95510b49d07ff08f095035262a19f38971e5445bb2f25e37466fa430af54b0b3
-
+Size: 1945340
+MD5sum: 678f384708d1c657565ff098245b3e4d
+SHA1: 322ba905bed621198c9005d11a59a0c6b07678bd
+SHA256: fca0d5b4bfc8042196b0d3d87fef618956fa36d51dda43677daea1fe9130fe96

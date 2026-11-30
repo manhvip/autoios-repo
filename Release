@@ -1,17 +1,17 @@
 Origin: AutoIOS
 Label: AutoIOS
 Suite: stable
+Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64
 Components: main
-Description: AutoIOS device packages
-Date: Mon, 30 Nov 2026 12:42:11 UTC
+Description: AutoIOS Cydia/Sileo repository
 MD5Sum:
- bd3675f32e63b5740140fc375c23c879              695 Packages
- 748c67095639eb1dbc280ec57eee91d1              469 Packages.gz
+ ac4e7818bf0426c3cab8b7ad04109eb5 694 Packages
+ 88cdd167d2c1c2d6deb73ac634d1c4de 463 Packages.gz
 SHA1:
- 47c5fef2a3d35995bd20ec136603afb01c2d9534              695 Packages
- ce4a0071224367b0bf2b41deba747ec1ac0e03ff              469 Packages.gz
+ 3cc747603c4864a79993bf00cbc53286e5093d10 694 Packages
+ 439e82f0ad09d313aba94aaca6b8107c6ce48a1b 463 Packages.gz
 SHA256:
- 280eff4a14cad1a27385975cfc46e7ed784667a23bae43e743c51b8613eb9a7b              695 Packages
- 32f3feb518045678db6cc5ed339344b2d1b5ef4fb111a6ae70ebca4348ca5e33              469 Packages.gz
+ 080caa3df8f5b270fdcbb1aee1279d7a21c0630f5e58ff16e194889025aeabdd 694 Packages
+ 9feb9a2bb162926e5551f60d91facf6fc4f8ab822b80c8f3295b8448057a26a3 463 Packages.gz
