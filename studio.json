@@ -5,7 +5,7 @@
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.135",
   "downloads": {
-    "win": "https://github.com/manhvip/autoioscode/releases/download/studio/0.2.87/Auto.IOS.Studio.Setup.0.2.87.exe",
+    "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
