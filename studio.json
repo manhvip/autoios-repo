@@ -1,15 +1,15 @@
 {
-  "version": "0.2.85",
+  "version": "0.2.86",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.85 — farm mát hơn + UX; khuyến nghị Device 0.4.133.",
+  "notes": "Studio 0.2.86 — bớt rớt farm stream; khuyến nghị Device 0.4.134.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.133",
+  "recommendedDevice": "0.4.134",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "2e63146862e52bc14d136b20b1ebeec4c36963658106b089e0002651ce22d6aa",
-    "mac": "ec69205118496725fa660d3e500d1813e7140f21c22fcc0e8c8fd3e3a4dfa5af"
+    "win": "0fea82f65b4d1bb2ad16e3ea795705418977ce7f8a24c793d97c5c457e62e21c",
+    "mac": "a19e111f07db6469b0d238352ec3edcbac11bb16e5f6f90210f884961b772c36"
   }
 }
