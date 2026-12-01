@@ -1,15 +1,15 @@
 {
-  "version": "0.2.92",
+  "version": "0.2.93",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.92 — Cài đặt máy: tab Kết nối / License. Khuyến nghị Device 0.4.135.",
+  "notes": "Studio 0.2.93 — tắt Change Device (Flow/Lua). Khuyến nghị Device 0.4.136.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.135",
+  "recommendedDevice": "0.4.136",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "ee389662a21d3b6001e676dd235d992f099ab52d44f6fe78f3e3fddd329c7104",
-    "mac": "28b3f03e0bc145422e7f49f66ce680e59e94fb08f90c2d046549640c420bd5e2"
+    "win": "fd9c897f65136dd99a62ba1927bf30b68db24937add107ab7c61369ab7cb8a72",
+    "mac": "2c132e147b5130a5818df8f9b2dab3d053c3d20ec447fd950b19bec35dd5205b"
   }
 }
