@@ -1,7 +1,7 @@
 {
-  "version": "0.2.89",
+  "version": "0.2.90",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.89 — farm hết kẹt connecting sau USB recycle. Khuyến nghị Device 0.4.135.",
+  "notes": "Studio 0.2.90 — Premium mua kèm device id tự kích hoạt qua deep link. Khuyến nghị Device 0.4.135.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.135",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "7cfb550e32eb117d36ea75aa80bee51dd776229ed7eb386b163cdd395b564056",
-    "mac": "b68fd1ad238b92c92f294b616afcac4dbda650eefe9fc88becad212898f99252"
+    "win": "2a82f86b93785c45741380da458e9702b793fda25520e9bd4a3499357c57bfd1",
+    "mac": "15fc0290e77756c107f5200e6d962e4a2e2bf9a632ee4d05da565fb2a526b118"
   }
 }
