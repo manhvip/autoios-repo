@@ -1,7 +1,7 @@
 {
-  "version": "0.2.90",
+  "version": "0.2.91",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.90 — Premium mua kèm device id tự kích hoạt qua deep link. Khuyến nghị Device 0.4.135.",
+  "notes": "Studio 0.2.91 — Premium kích hoạt trong Cài đặt từng máy. Khuyến nghị Device 0.4.135.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.135",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "2a82f86b93785c45741380da458e9702b793fda25520e9bd4a3499357c57bfd1",
-    "mac": "15fc0290e77756c107f5200e6d962e4a2e2bf9a632ee4d05da565fb2a526b118"
+    "win": "7efd314a7bd10d804880f03ed816182b1b0f022b55fa47eab6917ee698eb43ff",
+    "mac": "333967eba54dc4a1e5ad6ce3a5d637f4d6571f0aaa374dd52ba06d0f16e88741"
   }
 }
