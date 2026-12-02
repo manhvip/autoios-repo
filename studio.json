@@ -1,9 +1,9 @@
 {
   "version": "0.2.94",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.94 — farm stream không gọi /api/vnc/start (tránh View trắng sau upgrade). Cần Device 0.4.137.",
+  "notes": "Studio 0.2.94 — farm stream không gọi /api/vnc/start (tránh View trắng sau upgrade). Cần Device 0.4.138.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.137",
+  "recommendedDevice": "0.4.138",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
