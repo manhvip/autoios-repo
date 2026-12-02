@@ -1,15 +1,15 @@
 {
-  "version": "0.2.93",
+  "version": "0.2.94",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.93 — tắt Change Device (Flow/Lua). Khuyến nghị Device 0.4.136.",
+  "notes": "Studio 0.2.94 — farm stream không gọi /api/vnc/start (tránh View trắng sau upgrade). Cần Device 0.4.137.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.136",
+  "recommendedDevice": "0.4.137",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "fd9c897f65136dd99a62ba1927bf30b68db24937add107ab7c61369ab7cb8a72",
-    "mac": "2c132e147b5130a5818df8f9b2dab3d053c3d20ec447fd950b19bec35dd5205b"
+    "win": "305ed09a046386279fef2abb4fa081c357c258aa0be82c0441fd36d5a1018135",
+    "mac": "eb3cee4f89f0680576562f56115d44845b5e0b7c2ef9b65edebfe5dea884c60b"
   }
 }

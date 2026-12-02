@@ -6,12 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: AutoIOS Cydia/Sileo repository
+Date: Wed, 02 Dec 2026 02:26:05 UTC
 MD5Sum:
- 3ccc480675b2f8eed6236a55fc931e46 694 Packages
- 03a2ca6876fb3ee6712f983c66a0aa55 461 Packages.gz
+ 83a2c6a7d3e97851e714ba164a15c1dd 694 Packages
+ 5278858b7ffb02cfbe70ec6b00b7d5bc 463 Packages.gz
 SHA1:
- 5b3a070cb20111e4b177da51aec6b78a0fde4196 694 Packages
- 948fe30e92e3fd63e695c1aae157cd3ce27970b8 461 Packages.gz
+ 95828eaecf0c42b2e931512e809caf273d094386 694 Packages
+ 52228bfed36ea9ab29eb4edc2f5979b0d51ada4c 463 Packages.gz
 SHA256:
- 06f2f1417fb3404c29953f099aa1b499ef376184e9d7a3a32aabf670dd5a1265 694 Packages
- ab205cf18bbd72d41b9b320ce9047d86169f3bc086dcb350c4a4a489894f2ba4 461 Packages.gz
+ 29f752f77d39b58ee3d79c1581eff04898c28d4b4b78242b9040fad495095b13 694 Packages
+ 0f6408c84e38063a04965f62f22e1cb1d56ec10032576bb86af2d947798a4b64 463 Packages.gz
