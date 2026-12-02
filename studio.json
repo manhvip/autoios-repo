@@ -1,7 +1,7 @@
 {
-  "version": "0.2.96",
+  "version": "0.2.97",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.96 — sửa mất stream farm (hub liveness, pause, redial backoff). Chạy với Device 0.4.139.",
+  "notes": "Studio 0.2.97 — sửa rò socket usbmuxd (mất stream dần, Trust popup) và đóng gói ws cho farm. Chạy với Device 0.4.139.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.139",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "7f6371142b33cc6dcd187e10f39d9ee00096b39dc1b6a9f21a16c7ee94491b8e",
-    "mac": "9953a6f7bf046e89e6810db90359157fb311badd6383263a48728384b868cc75"
+    "win": "762a8172b23dc399f16054d3bdbdfb2ab30404df6d8382bac4298e10eadc5cc4",
+    "mac": "33f26f901c544fa8736c832de3b9e8f3f041a9d3e9d062a853053c5d34a50f27"
   }
 }
