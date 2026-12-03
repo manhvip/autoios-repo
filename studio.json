@@ -1,15 +1,15 @@
 {
-  "version": "0.2.97",
+  "version": "0.2.98",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.97 — sửa rò socket usbmuxd (mất stream dần, Trust popup) và đóng gói ws cho farm. Chạy với Device 0.4.139.",
+  "notes": "Studio 0.2.98 — phoneFps trần 12; farm heat fix. Cần Device 0.4.140 (TrollVNC -F 12 -P 35).",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.139",
+  "recommendedDevice": "0.4.140",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "762a8172b23dc399f16054d3bdbdfb2ab30404df6d8382bac4298e10eadc5cc4",
-    "mac": "33f26f901c544fa8736c832de3b9e8f3f041a9d3e9d062a853053c5d34a50f27"
+    "win": "3c74e48f917b75242bda0e0968bebf083a9f6d4807ebe046fbb21b24ee4245df",
+    "mac": "b4689ce11cb4bbfb0480b089c9e58fab16acfb23eb861ca765e4a3fc8da33aad"
   }
 }

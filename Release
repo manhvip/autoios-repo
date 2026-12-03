@@ -1,18 +1,18 @@
-Origin: AutoIOS
-Label: AutoIOS
+Origin: autoios
+Label: autoios
 Suite: stable
 Version: 1.0
-Codename: ios
+Codename: autoios
 Architectures: iphoneos-arm64
 Components: main
-Description: AutoIOS Cydia/Sileo repository
-Date: Wed, 02 Dec 2026 04:37:21 UTC
+Description: autoios jailbreak automation packages
+Date: Thu, 03 Dec 2026 09:52:22 UTC
 MD5Sum:
- 36696a0ae0b37a47c352f487dd572ba5              694 Packages
- 8f15e69c8737485efc64ff1432c99910              454 Packages.gz
+ d0b77768300cff9d9881a605a564ff41 694 Packages
+ 2c09367fd318d21bed88736fb2dfc555 464 Packages.gz
 SHA1:
- f86b7dc2666255c57badfc254fde036809fc0676              694 Packages
- afee2de283b1d3ffb348113b0f82bd657946b7ac              454 Packages.gz
+ 9dfa6409e7a0ead024325a8ed59b8f57ab0c66a6 694 Packages
+ 94225e32b3db0e9d8ce90685d0f5e0bc703937ec 464 Packages.gz
 SHA256:
- ec844fc2be7a85f806d7b5ee9fff884df47cc35ca55898d616ddf3b276169ce7              694 Packages
- d7c7c7abd74a08965b3faf8aba9e25aa1ff75a3f7ab57bf57b144a4124077c81              454 Packages.gz
+ 40fcfe2003e3afe441e942b1f8cd5344f41c27c92c89dd97292cc5a3b1a6bc0b 694 Packages
+ b32c7632e3aa6208472c5abe4b5b5748be4f991d3cc6c658008e5c3e121b476b 464 Packages.gz
