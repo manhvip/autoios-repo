@@ -1,7 +1,7 @@
 {
-  "version": "0.2.98",
+  "version": "0.2.99",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.98 — phoneFps trần 12; farm heat fix. Cần Device 0.4.140 (TrollVNC -F 12 -P 35).",
+  "notes": "Studio 0.2.99 — farm 50 máy, USB probe nhanh sau cài/restart. Cần Device 0.4.140.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.140",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "3c74e48f917b75242bda0e0968bebf083a9f6d4807ebe046fbb21b24ee4245df",
-    "mac": "b4689ce11cb4bbfb0480b089c9e58fab16acfb23eb861ca765e4a3fc8da33aad"
+    "win": "7867c2141cc5b8da91d7c0cb069957118a2cf4813d6a34d46ad31f16107aa695",
+    "mac": "2cb9c881a4d95704713f0e6a97fffe76c552acedce571d3b9e5b003cd7e71f60"
   }
 }

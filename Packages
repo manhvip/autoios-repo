@@ -13,7 +13,7 @@ Architecture: iphoneos-arm64
 Version: 0.4.140
 Installed-Size: 7364
 Filename: debs/com.manhvip.autoios_0.4.140_iphoneos-arm64.deb
-Size: 1944738
-MD5sum: 623174f083544f5fdee5b30621f32b27
-SHA1: 2a1e9ef3af70e78998d363888d9343c0e1578cf4
-SHA256: 9af7a8cd2673e0dd6fea87e49757ea4e1c6d1b71c1bc429607bebd7acb8e4409
+Size: 1944886
+MD5sum: fe856c5f768678edf9c63be3a46c3ce9
+SHA1: 235cdcdc9b98d89953428b6b40ed6723f13b403d
+SHA256: 0ba80ef899ce4e32b22bb9d81e39fed7e68e16559e9d34c627a0c3c863346164
