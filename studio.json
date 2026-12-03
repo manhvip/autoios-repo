@@ -1,7 +1,7 @@
 {
-  "version": "0.2.100",
+  "version": "0.2.101",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.100 — farm stream sau Sileo upgrade. Cần Device 0.4.141.",
+  "notes": "Studio 0.2.101 — Modal/aria, Settings/Welcome gọn. Cần Device 0.4.141.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.141",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "97400ee8d2ddaaf9289e67e955169fadd48cc68df039142b73ce20bb3e00725e",
-    "mac": "63cfdde9aa93fa24e6396df5687bec0ca04c17af3feb444a233ff12c2d8e1fde"
+    "win": "5a79cf1f2b6071fdf0dacce204c0fb167cbc99f93a1668571e21f88f6a18d8b8",
+    "mac": "6269ce1036f22d3793fa44ebf04c687968a45a5783cae76567f9701076cdc25b"
   }
 }
