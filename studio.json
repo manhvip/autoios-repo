@@ -1,7 +1,7 @@
 {
-  "version": "0.2.101",
+  "version": "0.2.102",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.101 — Modal/aria, Settings/Welcome gọn. Cần Device 0.4.141.",
+  "notes": "Studio 0.2.102 — Settings/Welcome layout restore + landing web SEO (portal). Device 0.4.141.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.141",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "5a79cf1f2b6071fdf0dacce204c0fb167cbc99f93a1668571e21f88f6a18d8b8",
-    "mac": "6269ce1036f22d3793fa44ebf04c687968a45a5783cae76567f9701076cdc25b"
+    "win": "c138b4d1c0129d9ff33c7ce7927e4e91138721189d675587be386d810640085a",
+    "mac": "1fa1542ec0c4d1ef505ee5d12e845b56ee858c52a11ef15e83209470604fa76d"
   }
 }
