@@ -1,15 +1,15 @@
 {
-  "version": "0.2.99",
+  "version": "0.2.100",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.99 — farm 50 máy, USB probe nhanh sau cài/restart. Cần Device 0.4.140.",
+  "notes": "Studio 0.2.100 — farm stream sau Sileo upgrade. Cần Device 0.4.141.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.140",
+  "recommendedDevice": "0.4.141",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "7867c2141cc5b8da91d7c0cb069957118a2cf4813d6a34d46ad31f16107aa695",
-    "mac": "2cb9c881a4d95704713f0e6a97fffe76c552acedce571d3b9e5b003cd7e71f60"
+    "win": "97400ee8d2ddaaf9289e67e955169fadd48cc68df039142b73ce20bb3e00725e",
+    "mac": "63cfdde9aa93fa24e6396df5687bec0ca04c17af3feb444a233ff12c2d8e1fde"
   }
 }
