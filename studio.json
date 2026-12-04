@@ -1,9 +1,9 @@
 {
   "version": "0.2.102",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.102 — Settings/Welcome layout restore + landing web SEO (portal). Device 0.4.141.",
+  "notes": "Studio 0.2.102 — khuyến nghị Device 0.4.142 (màn tĩnh không poll TrollVNC liên tục).",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.141",
+  "recommendedDevice": "0.4.142",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
