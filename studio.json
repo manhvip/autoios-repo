@@ -1,7 +1,7 @@
 {
-  "version": "0.2.102",
+  "version": "0.2.103",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.102 — khuyến nghị Device 0.4.142 (màn tĩnh không poll TrollVNC liên tục).",
+  "notes": "Studio 0.2.103 — farm grid fullscreen, file per phone, Explorer thumbs. Cần Device 0.4.142.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.142",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "c138b4d1c0129d9ff33c7ce7927e4e91138721189d675587be386d810640085a",
-    "mac": "1fa1542ec0c4d1ef505ee5d12e845b56ee858c52a11ef15e83209470604fa76d"
+    "win": "a7bb1926ef5d0dfeb281d22141a91b4711a1c55e09ecd021e834a4afd9f7ce2c",
+    "mac": "8fcf0ee9672295e33f2004fd41b03b89ad350c49504db5e9ba9ca767e3d70736"
   }
 }
