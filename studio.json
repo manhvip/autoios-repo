@@ -1,7 +1,7 @@
 {
-  "version": "0.2.103",
+  "version": "0.2.104",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.103 — farm grid fullscreen, file per phone, Explorer thumbs. Cần Device 0.4.142.",
+  "notes": "Studio 0.2.104 — Runs toolbar, license tier icons on status bar. Cần Device 0.4.142.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.142",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "a7bb1926ef5d0dfeb281d22141a91b4711a1c55e09ecd021e834a4afd9f7ce2c",
-    "mac": "8fcf0ee9672295e33f2004fd41b03b89ad350c49504db5e9ba9ca767e3d70736"
+    "win": "87f50905631426229357b982dccff2d13d226a0c5d254407672394811f1aef3c",
+    "mac": "9bfd2d733d649f532547221258275ca93a597fc49ca7f9ec64f02fdbba6b062e"
   }
 }
