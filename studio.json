@@ -1,7 +1,7 @@
 {
-  "version": "0.2.104",
+  "version": "0.2.105",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.104 — Runs toolbar, license tier icons on status bar. Cần Device 0.4.142.",
+  "notes": "Studio 0.2.105 — Windows x64 installer; updater waits for quit. Cần Device 0.4.142.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.142",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "87f50905631426229357b982dccff2d13d226a0c5d254407672394811f1aef3c",
-    "mac": "9bfd2d733d649f532547221258275ca93a597fc49ca7f9ec64f02fdbba6b062e"
+    "win": "a78333d85ab52f7a4fff5da333f6fa968abd1d57c06627f772e23b1f09480401",
+    "mac": "bc13c940d99ff303c622b18e84ace53f4666c2055f1ad32683fb0ad24a922f91"
   }
 }
