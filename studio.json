@@ -1,7 +1,7 @@
 {
   "version": "0.2.107",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.107 — ẩn runs bar, xóa job, screenshot PNG. Cần Device 0.4.142.",
+  "notes": "Studio 0.2.107 (rebuild) — Windows NSIS assisted; update script taskkill Studio. Cần Device 0.4.142.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.142",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "ba7736e3187658d1d398b70196a7232049df5f64ce885f119abb5120dcf1d38c",
-    "mac": "1270b22eb4e010e08c408454aa0302a21ef84608d34c4d6e7ba25b350777642b"
+    "win": "c84cc6d2556f95a343d058118b964de07afac464ba1c59a9d8fbdf0eb7b63f90",
+    "mac": "e655ce03c96701956b083e61f57aefe64d54cdb60fe659e50042b0f6e5e63f8b"
   }
 }
