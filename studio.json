@@ -1,7 +1,7 @@
 {
   "version": "0.2.108",
   "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.108 — Settings chrome; portal buy link. Cần Device 0.4.142.",
+  "notes": "Studio 0.2.108 (rebuild) — Windows oneClick silent + TEMP setup + wizard fallback. Cần Device 0.4.142.",
   "minDevice": "0.4.118",
   "recommendedDevice": "0.4.142",
   "downloads": {
@@ -9,7 +9,7 @@
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "7df42a99913aa272453bb71854d243ac3a8cfaa6afcb1dd3d8144c28f2afe066",
-    "mac": "f30b84123e6c81efdb867c4b6827656134888d76eca42b79fbbf71fcb6ae0bc5"
+    "win": "a0ada98a33077a83111833b836fb926496ee691b88d5d721e2dd2a13de5433ff",
+    "mac": "b6dc4e1ab2b867cdf5527ea243eceac4a64fabf33dbc780c57b44c09d42ac304"
   }
 }
