@@ -1,15 +1,15 @@
 {
-  "version": "0.2.115",
-  "url": "https://autoios.mxmmo.com/en/install-studio",
-  "notes": "Studio 0.2.115 — sửa cập nhật trong app trên Windows (bỏ script cmd bị kẹt, chạy thẳng bộ cài). Bản 0.2.105–0.2.114 cần cài tay một lần từ web. Cần Device 0.4.142.",
+  "version": "1.0.0",
+  "url": "https://autoios.mxmmo.com/docs/cai-studio",
+  "notes": "Studio 1.0.0 — bản công khai thương mại đầu tiên, đánh số lại từ 0.2.x. Không có thay đổi chức năng so với 0.2.121.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "0.4.142",
+  "recommendedDevice": "1.0.0",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "93c040286937c736d8be1739301ac12bbddf72df9bcec8d2a8048d2484b60277",
-    "mac": "717650c56b14b07b7771319e293046d635b6fbfabb069af855c4faad870d9742"
+    "win": "34e02e4635f7f8f0b994494ab7a70e1e3b58afe254d5bc3584c8f9cb6ff6c14f",
+    "mac": "174c19c15aa446606c867fd16f11ed4c9334bf2eacdbf76b0bb82e2a3c2c24ca"
   }
 }
