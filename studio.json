@@ -1,15 +1,15 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.5 — Flow: node HTTP làm lại theo omnilogin (tab Headers/Response, Data path, gán vào biến). Gồm các cải tiến 1.0.4: chạy từ node, log theo node, bảng biến JSON, cập nhật không còn tải nhầm file cũ.",
+  "notes": "Studio 1.0.6 — Flow: node HTTP có PUT/PATCH/DELETE và một biến kết quả. Device 1.0.3: sửa httpGet/httpPost báo 0 với http://tên-miền, thêm httpRequest.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.2",
+  "recommendedDevice": "1.0.3",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.5.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.5-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.6.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.6-arm64.dmg"
   },
   "sha256": {
-    "win": "d885303c5dac9a07f76241bc4db33d993029f8112099b5d81c3d0166a884c88a",
-    "mac": "ea1063b684ef222f2a268ee5a18969646f1625f8e1dc5afc39a56ccabc1313f8"
+    "win": "5d00b2878c5dabb912ea188ad121d22aac061936224ca4dfb599c8ee4c5525d4",
+    "mac": "578a84970970b5e20d3efdfe05cbcd9e65f3728344aba4d2187e33a88611501f"
   }
 }
