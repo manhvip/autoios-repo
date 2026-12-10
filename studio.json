@@ -1,15 +1,15 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.10 — dây đỏ hoạt động như nhau trên mọi node có cổng đỏ (mở app, tắt app, mở URL, nhập chữ, ghi file…): thất bại thì đi dây đỏ, không nối dây đỏ thì dừng.",
+  "notes": "Studio 1.0.11 — sửa flow kết thúc sớm khi dây xanh và dây đỏ cùng nối vào một node hoặc gặp lại nhau phía sau.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.6",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.10.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.10-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.11.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.11-arm64.dmg"
   },
   "sha256": {
-    "win": "a67057d1ba1a677c25517baedf4d6e48b695477d6c0d252c21fc6b8c194e4867",
-    "mac": "d3a98837f38be4ecbfcce9f38ac90d47a394bb70c3d74b166d5acf7a55d665a9"
+    "win": "5f6dc1bd92da9695bef504af6d4b692f4f77eeb6d45e3359922acc4495518edd",
+    "mac": "10e33e8c0946ed0984f20ec5797d864511cda6f292bb4cf67b46260d7d81d615"
   }
 }
