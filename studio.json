@@ -1,15 +1,15 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.3 — Flow: bấm chạy trên node = chạy node đó và các node sau; log theo node (xanh/đỏ); bảng biến dạng JSON; HTTP có kiểu phản hồi JSON/Text. Kiểm tra cập nhật lấy bản mới nhất từ cả VPS.",
+  "notes": "Studio 1.0.4 — sửa lỗi không cập nhật/không cài được: mỗi bản có tên file riêng nên không còn tải nhầm file cũ từ cache. Gồm Flow: chạy từ node, log theo node, bảng biến JSON, HTTP JSON/Text.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.2",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.4.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.4-arm64.dmg"
   },
   "sha256": {
-    "win": "9207b7cbf1a1235985ef7816a28040609a1b3e8d1e54117c9c27395a6d8965ba",
-    "mac": "576b80cc8b334c93318dba95e76565a5cf468e127766292544984b480e1c219e"
+    "win": "bb51604553550dd525259ccf952008224b12e28ae432a7834496ae8c7a968821",
+    "mac": "dac18194097b9bbb2a4152ff72290e5baae04b2c04e26b4db408b5dae72f7272"
   }
 }
