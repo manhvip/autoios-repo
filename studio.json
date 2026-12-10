@@ -1,15 +1,15 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.0 — bản công khai thương mại đầu tiên, đánh số lại từ 0.2.x. Không có thay đổi chức năng so với 0.2.121.",
+  "notes": "Studio 1.0.1 — Flow: node HTTP mới, node Lua xuất biến thẳng từ code (gộp vào nhóm Nâng cao), node Nhập chữ có toạ độ X/Y tuỳ chọn. Device: sửa Stop bị treo khi đang gọi httpGet/httpPost.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.0",
+  "recommendedDevice": "1.0.1",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio-Setup.exe",
     "mac": "https://autoios.mxmmo.com/downloads/Auto-IOS-Studio.dmg"
   },
   "sha256": {
-    "win": "34e02e4635f7f8f0b994494ab7a70e1e3b58afe254d5bc3584c8f9cb6ff6c14f",
-    "mac": "174c19c15aa446606c867fd16f11ed4c9334bf2eacdbf76b0bb82e2a3c2c24ca"
+    "win": "daa732dce01bc2976ea213bf63c1647c6020c808fbe762aedb8cf247fd909702",
+    "mac": "9562ccfa214db3950de34c064f049525ed21fb3681e3650790cab499c3e8a29f"
   }
 }
