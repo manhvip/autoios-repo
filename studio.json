@@ -1,15 +1,15 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.6 — Flow: node HTTP có PUT/PATCH/DELETE và một biến kết quả. Device 1.0.3: sửa httpGet/httpPost báo 0 với http://tên-miền, thêm httpRequest.",
+  "notes": "Studio 1.0.7 — dây đỏ nhận lỗi miss (tìm ảnh/chữ không thấy giờ đỏ), HTTP giữ kết quả thô và báo lỗi. Device 1.0.4: log lý do lỗi mạng khi HTTP thất bại.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.3",
+  "recommendedDevice": "1.0.4",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.6.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.6-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.7.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.7-arm64.dmg"
   },
   "sha256": {
-    "win": "5d00b2878c5dabb912ea188ad121d22aac061936224ca4dfb599c8ee4c5525d4",
-    "mac": "578a84970970b5e20d3efdfe05cbcd9e65f3728344aba4d2187e33a88611501f"
+    "win": "32c80a6e26da0b02218e7e27b692bcf24d57e98ce99042ddd4e108277263a11c",
+    "mac": "f62422f057402f83eaf22a5764b04df2511b05bafea471391cad24cb3c2b48c6"
   }
 }
