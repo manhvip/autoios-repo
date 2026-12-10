@@ -1,15 +1,15 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.8 — tap/swipe/màu không thấy mà không nối dây đỏ thì dừng flow; node HTTP báo lỗi rõ. Device 1.0.5: HTTP không phản hồi trả nil kèm lý do lỗi mạng.",
+  "notes": "Studio 1.0.9 — quầng sáng quanh node đang chạy/lỗi. Device 1.0.6: HTTP http:// chạy được (sửa lỗi -1022), hỗ trợ PUT/PATCH/DELETE.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.5",
+  "recommendedDevice": "1.0.6",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.8.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.8-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.9.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.9-arm64.dmg"
   },
   "sha256": {
-    "win": "da49ac3a84455ca450955349c9f0d78652da9cae226ac9b792f0b1d4dea9981d",
-    "mac": "369198ce603e10ddb7a93961fa348612cfa9ba3745284975ba61670bcf480980"
+    "win": "ba1598a68f688b9a488f2b6829c25bfa1679f136f85c33335fd94169a0d8a026",
+    "mac": "58f25c831fc9ff69d4b49fd5b9a8b33ff40803c012f6b217966c3565be150041"
   }
 }
