@@ -1,15 +1,15 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.12 — thêm node Proxy, Lấy IP, Đọc file, Xuất file cho Flow Builder.",
+  "notes": "Studio 1.0.13 — node Đọc file / Xuất file chỉ chọn file cùng thư mục với flow hoặc Lua.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.6",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.12.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.12-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.13.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.13-arm64.dmg"
   },
   "sha256": {
-    "win": "7b7748e7f8883213a21637c70307ed8a1e2944037edc264795931527de7ae49b",
-    "mac": "802da56f1ac3946b4ede00da1b0f077452866d7949f1ab51fcc02c49bfc305b4"
+    "win": "5bbf3df8ca08a0037e6e1cf57279f4e089b85406743b6b0aaf21c956ca671968",
+    "mac": "5b3244e894a45ae64e6fe85b2f3a5cc5f070e5927aa3e0332411b242f3000f80"
   }
 }
