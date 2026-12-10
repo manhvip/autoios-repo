@@ -1,15 +1,15 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.11 — sửa flow kết thúc sớm khi dây xanh và dây đỏ cùng nối vào một node hoặc gặp lại nhau phía sau.",
+  "notes": "Studio 1.0.12 — thêm node Proxy, Lấy IP, Đọc file, Xuất file cho Flow Builder.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.6",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.11.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.11-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.12.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.12-arm64.dmg"
   },
   "sha256": {
-    "win": "5f6dc1bd92da9695bef504af6d4b692f4f77eeb6d45e3359922acc4495518edd",
-    "mac": "10e33e8c0946ed0984f20ec5797d864511cda6f292bb4cf67b46260d7d81d615"
+    "win": "7b7748e7f8883213a21637c70307ed8a1e2944037edc264795931527de7ae49b",
+    "mac": "802da56f1ac3946b4ede00da1b0f077452866d7949f1ab51fcc02c49bfc305b4"
   }
 }
