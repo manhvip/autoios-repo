@@ -1,15 +1,15 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Device 1.0.7 + Studio 1.0.14 — HTTP đi thẳng (không lỗi proxy 310), bảng Biến hiển thị đủ JSON dài.",
+  "notes": "Device 1.0.8 + Studio 1.0.15 — dọn tên, bỏ kiểm tra tweak khác.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.7",
+  "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.14.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.14-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.15.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.15-arm64.dmg"
   },
   "sha256": {
-    "win": "6f7cfaf85d6b823caa1b3323dfa016c2fc6ecb8715cdd76ed0f0b1a6c38438f6",
-    "mac": "3d3a7be46c6ef0a7a3375661bb4e2c8ae1c2a9ae2f43ebaca739435e4821132b"
+    "win": "cc51380075654ff1bc71ad8b36d6df9c2513e56ad6241b3c8ddc711478b766d3",
+    "mac": "6552c1b06392d20207f3bab53489697cecba46a4c83bdb659b0328453261dcc2"
   }
 }
