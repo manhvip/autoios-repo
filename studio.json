@@ -1,15 +1,15 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.20 — Thuộc tính node rộng, 2 tab Tùy chọn/Cài đặt; bỏ cột trống cạnh màn hình.",
+  "notes": "Studio 1.0.21 — Timeout, Số lần thử về tab Tùy chọn.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.20.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.20-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.21.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.21-arm64.dmg"
   },
   "sha256": {
-    "win": "34480cf1c23abddff81b7bb5c7441ccca2d69780b6b5947cdfa2b48b2a4491dd",
-    "mac": "20dd179431140f7048c8248ef273d74acefa346395a99e64a5cffdbc5c3ce0d4"
+    "win": "b0a33864cca90e21ad413263601fae23a99dab9c5bcd7d8efce3bcb734cc1ab2",
+    "mac": "cd9e01c0440875e5280938632b4ab9f653ed4495a64af8f841a9e00996845d48"
   }
 }
