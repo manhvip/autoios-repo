@@ -1,15 +1,15 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Device 1.0.8 + Studio 1.0.15 — dọn tên, bỏ kiểm tra tweak khác.",
+  "notes": "Studio 1.0.16 — sửa node If nhận {biến}, thêm nút chọn biến ở mọi ô nhập.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.15.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.15-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.16.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.16-arm64.dmg"
   },
   "sha256": {
-    "win": "cc51380075654ff1bc71ad8b36d6df9c2513e56ad6241b3c8ddc711478b766d3",
-    "mac": "6552c1b06392d20207f3bab53489697cecba46a4c83bdb659b0328453261dcc2"
+    "win": "7f32d07efb8a8dd66ce1c3da09482deaac76f5e9a4727d2ed45ff69ff89aef41",
+    "mac": "473fb65398ae5c8e2adf01ddbd8b2fc6dbefe23e9afb711132c8b5c3183136eb"
   }
 }
