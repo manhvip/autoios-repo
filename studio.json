@@ -1,15 +1,15 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.14",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.13 — node Đọc file / Xuất file chỉ chọn file cùng thư mục với flow hoặc Lua.",
+  "notes": "Device 1.0.7 + Studio 1.0.14 — HTTP đi thẳng (không lỗi proxy 310), bảng Biến hiển thị đủ JSON dài.",
   "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.6",
+  "recommendedDevice": "1.0.7",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.13.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.13-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.14.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.14-arm64.dmg"
   },
   "sha256": {
-    "win": "5bbf3df8ca08a0037e6e1cf57279f4e089b85406743b6b0aaf21c956ca671968",
-    "mac": "5b3244e894a45ae64e6fe85b2f3a5cc5f070e5927aa3e0332411b242f3000f80"
+    "win": "6f7cfaf85d6b823caa1b3323dfa016c2fc6ecb8715cdd76ed0f0b1a6c38438f6",
+    "mac": "3d3a7be46c6ef0a7a3375661bb4e2c8ae1c2a9ae2f43ebaca739435e4821132b"
   }
 }
