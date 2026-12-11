@@ -1,15 +1,15 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.17 — nút chọn biến </> bên phải ô nhập, danh sách biến có đường kẻ ngăn.",
+  "notes": "Studio 1.0.18 — thanh trên gọn, thuộc tính nổi, kéo chuột trái dịch canvas, Shift chọn nhiều.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.17.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.17-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.18.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.18-arm64.dmg"
   },
   "sha256": {
-    "win": "bac7d99e63a5dfc80a4413eb2e18a1afcc401259a74a5152859073dad5b5e3ca",
-    "mac": "e4a825b637cc6d450070dd0956713e5f1beb9726fbd625b89f9789810d6365e3"
+    "win": "880a3390b5b3daac286c104b9f5d9e3fb7ab8aeb4e5eb5287a3682286d39ef31",
+    "mac": "5f3b35db105179e63c35c52227467ecbea5976a6397fcd10ccc06e607d8eb358"
   }
 }
