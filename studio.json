@@ -1,15 +1,15 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.18 — thanh trên gọn, thuộc tính nổi, kéo chuột trái dịch canvas, Shift chọn nhiều.",
+  "notes": "Studio 1.0.19 — Thuộc tính node luôn nổi lên khi bấm, bỏ cột bên trái.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.18.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.18-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.19.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.19-arm64.dmg"
   },
   "sha256": {
-    "win": "880a3390b5b3daac286c104b9f5d9e3fb7ab8aeb4e5eb5287a3682286d39ef31",
-    "mac": "5f3b35db105179e63c35c52227467ecbea5976a6397fcd10ccc06e607d8eb358"
+    "win": "928450ba4f48a256f9642b15f724baf713456efb01153da84327ce3a633644ae",
+    "mac": "006acd3a0f5007925249e26662becc9d33a4cf4ca12f6f6da02ed5e268713745"
   }
 }
