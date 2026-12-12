@@ -1,15 +1,15 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.21 — Timeout, Số lần thử về tab Tùy chọn.",
+  "notes": "Studio 1.0.22 — Ghi chú thành node; file mã hoá chỉ hiện thông báo; gọn thanh Flow; chọn máy dưới thanh file.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.21.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.21-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.22.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.22-arm64.dmg"
   },
   "sha256": {
-    "win": "b0a33864cca90e21ad413263601fae23a99dab9c5bcd7d8efce3bcb734cc1ab2",
-    "mac": "cd9e01c0440875e5280938632b4ab9f653ed4495a64af8f841a9e00996845d48"
+    "win": "f655d8ce306fec971b8b3fdb4112009ba02e69f6b0aa148a67310b8efc751191",
+    "mac": "7dae24ef745a6d16ada96016403d2a658721a1b11f873fd03dc443a54a70eaa0"
   }
 }
