@@ -1,15 +1,15 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.24 — Giải mã luôn hỏi mật khẩu; ghi usb.log để truy lỗi mất stream.",
+  "notes": "Studio 1.0.25 — Sửa lỗi chạy Flow khi body HTTP nhiều dòng; nút {} chọn biến luôn chèn {tên}.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.24.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.24-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.25.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.25-arm64.dmg"
   },
   "sha256": {
-    "win": "13746778913fab834cd76e2d51f7863dd4f174cd8992f52131e97968eb0c19c0",
-    "mac": "5ad150d76be10f1c69e7f75820dce3abc124bbcbce50e8316c73c15286d772a0"
+    "win": "e4a5abf6fa9cd6c47d3d699bf77d315ce2538e0260303758ff5d5af82270707d",
+    "mac": "c75f21dd903ca8489405970d8c2d50af324cec5bf6515ddebaa32307d99608e5"
   }
 }
