@@ -1,15 +1,15 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.29 — Sửa dây quay ngược qua node Chờ; console không báo trùng dòng If.",
+  "notes": "Studio 1.0.30 — Flow dừng đúng ở node cuối; HTTP có dây đỏ; console một hàng mỗi node.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.29.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.29-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.30.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.30-arm64.dmg"
   },
   "sha256": {
-    "win": "34be6149059038fb2369e7627c824cc4e37a62f7705f4112896482a77c123543",
-    "mac": "1e9f15b834f2d59082b91bf97ba4e06244389b38bde2b919a9f227d3c4730a81"
+    "win": "95af8ac4f708155a586b840ed1a661764e0b3690256afddd8eb35d44b0fb5b18",
+    "mac": "ddb04b36547dd1105680bd8bc2cbc26687428132ab76ed9ea4e58c8b41b50ac8"
   }
 }
