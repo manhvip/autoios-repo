@@ -1,15 +1,15 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.30 — Flow dừng đúng ở node cuối; HTTP có dây đỏ; console một hàng mỗi node.",
-  "minDevice": "0.4.118",
-  "recommendedDevice": "1.0.8",
+  "notes": "Studio 1.0.31 — Flow mới lưu .flow (cần Device 1.0.9); mã hoá làm mới tab đang mở.",
+  "minDevice": "1.0.9",
+  "recommendedDevice": "1.0.9",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.30.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.30-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.31.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.31-arm64.dmg"
   },
   "sha256": {
-    "win": "95af8ac4f708155a586b840ed1a661764e0b3690256afddd8eb35d44b0fb5b18",
-    "mac": "ddb04b36547dd1105680bd8bc2cbc26687428132ab76ed9ea4e58c8b41b50ac8"
+    "win": "08791b7666a267bed7492785c23a52884d65e556ecb2ee461ca8f22f089f9b62",
+    "mac": "a49b60143035ffa62c001286a38abf61169db70b14f8ea7836e60f97b53f69a8"
   }
 }
