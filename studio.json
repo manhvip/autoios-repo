@@ -1,15 +1,15 @@
 {
-  "version": "1.0.23",
+  "version": "1.0.24",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.23 — Mã hoá cho cả Flow; Explorer tự thử lại khi tải file từ máy lỗi.",
+  "notes": "Studio 1.0.24 — Giải mã luôn hỏi mật khẩu; ghi usb.log để truy lỗi mất stream.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.23.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.23-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.24.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.24-arm64.dmg"
   },
   "sha256": {
-    "win": "76b59b817be4093d8b488ff20b25d09ead963b26a51ab496e1dcb1dac81a87ee",
-    "mac": "b86a780b285a7da9b21f6fdf24ab0a326444beedf51f9bc5bbb5c369c8d699a2"
+    "win": "13746778913fab834cd76e2d51f7863dd4f174cd8992f52131e97968eb0c19c0",
+    "mac": "5ad150d76be10f1c69e7f75820dce3abc124bbcbce50e8316c73c15286d772a0"
   }
 }
