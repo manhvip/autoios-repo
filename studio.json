@@ -1,15 +1,15 @@
 {
-  "version": "1.0.25",
+  "version": "1.0.26",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.25 — Sửa lỗi chạy Flow khi body HTTP nhiều dòng; nút {} chọn biến luôn chèn {tên}.",
+  "notes": "Studio 1.0.26 — If đọc đúng {biến.trường} và so sánh số/chữ đúng.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.25.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.25-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.26.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.26-arm64.dmg"
   },
   "sha256": {
-    "win": "e4a5abf6fa9cd6c47d3d699bf77d315ce2538e0260303758ff5d5af82270707d",
-    "mac": "c75f21dd903ca8489405970d8c2d50af324cec5bf6515ddebaa32307d99608e5"
+    "win": "83a2b4d8b44fe7ba16c67330e72392e8a4510768a6a24b9b2033248982e02c79",
+    "mac": "b3c219155a19148eedae763673c45b1a542aff9bb725d05483a0d33f43a506c8"
   }
 }
