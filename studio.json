@@ -1,15 +1,15 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.26 — If đọc đúng {biến.trường} và so sánh số/chữ đúng.",
+  "notes": "Studio 1.0.27 — Flow chạy được dây quay ngược (retry); If so sánh chữ; console đỏ khi If đi dây Else.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.26.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.26-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.27.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.27-arm64.dmg"
   },
   "sha256": {
-    "win": "83a2b4d8b44fe7ba16c67330e72392e8a4510768a6a24b9b2033248982e02c79",
-    "mac": "b3c219155a19148eedae763673c45b1a542aff9bb725d05483a0d33f43a506c8"
+    "win": "0236dd0593866e93be37a9d4dc303ddeeff3a4b7b94d0c8eaf8afdf5f86daecb",
+    "mac": "815298c9448402172058c433ff5c71ca09edbab45f0e137722c548ee090e8043"
   }
 }
