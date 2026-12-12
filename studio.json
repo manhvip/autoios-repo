@@ -1,15 +1,15 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.22 — Ghi chú thành node; file mã hoá chỉ hiện thông báo; gọn thanh Flow; chọn máy dưới thanh file.",
+  "notes": "Studio 1.0.23 — Mã hoá cho cả Flow; Explorer tự thử lại khi tải file từ máy lỗi.",
   "minDevice": "0.4.118",
   "recommendedDevice": "1.0.8",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.22.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.22-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.23.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.23-arm64.dmg"
   },
   "sha256": {
-    "win": "f655d8ce306fec971b8b3fdb4112009ba02e69f6b0aa148a67310b8efc751191",
-    "mac": "7dae24ef745a6d16ada96016403d2a658721a1b11f873fd03dc443a54a70eaa0"
+    "win": "76b59b817be4093d8b488ff20b25d09ead963b26a51ab496e1dcb1dac81a87ee",
+    "mac": "b86a780b285a7da9b21f6fdf24ab0a326444beedf51f9bc5bbb5c369c8d699a2"
   }
 }
