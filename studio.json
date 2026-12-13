@@ -1,15 +1,15 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.32 — sửa ảnh không hiện; Chạm chữ/ảnh tìm lần hai trong vùng rộng hơn.",
+  "notes": "Studio 1.0.33 — sửa View không xoay ngang khi đổi máy.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.9",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.32.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.32-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.33.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.33-arm64.dmg"
   },
   "sha256": {
-    "win": "9a63e7ed5ec36154cf0d449b01e476f69ba50bf5556d76f99d5f8fe55f7dc84b",
-    "mac": "ea835598c564a24875b702589c57d562a42b27e8b452beafe399acc3f965f9b6"
+    "win": "ab82257d4c1f09fc7e990002cd7112c9f16c754b98fc89ab1825dcc5cdaa0196",
+    "mac": "e7c1826dcc41cb99b9de9c84128ac033ea18af16798b4caa48776c2ca0c9f343"
   }
 }
