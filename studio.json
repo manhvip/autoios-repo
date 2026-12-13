@@ -1,15 +1,15 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.34",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.33 — sửa View không xoay ngang khi đổi máy.",
+  "notes": "Studio 1.0.34 — lưới thiết bị: máy ngang xoay lấp đầy tile.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.9",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.33.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.33-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.34.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.34-arm64.dmg"
   },
   "sha256": {
-    "win": "ab82257d4c1f09fc7e990002cd7112c9f16c754b98fc89ab1825dcc5cdaa0196",
-    "mac": "e7c1826dcc41cb99b9de9c84128ac033ea18af16798b4caa48776c2ca0c9f343"
+    "win": "4eabce14f799303f11f3f44760342d9d1581f5c3d567eaad40942820c9a86c20",
+    "mac": "0b7480f06f129f81abab00e1fedba5d1e6ee057599978dff3eefec48ddb03b97"
   }
 }
