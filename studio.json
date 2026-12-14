@@ -1,15 +1,15 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.34 — lưới thiết bị: máy ngang xoay lấp đầy tile.",
+  "notes": "Studio 1.0.35 — mỗi máy chạy riêng, Home/Back dùng được khi đang chạy, Helper copy app.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.9",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.34.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.34-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.35.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.35-arm64.dmg"
   },
   "sha256": {
-    "win": "4eabce14f799303f11f3f44760342d9d1581f5c3d567eaad40942820c9a86c20",
-    "mac": "0b7480f06f129f81abab00e1fedba5d1e6ee057599978dff3eefec48ddb03b97"
+    "win": "798e02f9f4cbc91d41e6909429e20615cc2651ef997631407864c5999fc81e0a",
+    "mac": "b23518ca5e6658bac0cca4f8cc0e70286f8fdff7a63b5bf213552ca399b42f49"
   }
 }
