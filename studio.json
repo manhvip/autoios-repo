@@ -1,15 +1,15 @@
 {
-  "version": "1.0.35",
+  "version": "1.0.36",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.35 — mỗi máy chạy riêng, Home/Back dùng được khi đang chạy, Helper copy app.",
+  "notes": "Studio 1.0.36 — View tự chuyển theo máy, Console xem log từng máy.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.9",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.35.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.35-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.36.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.36-arm64.dmg"
   },
   "sha256": {
-    "win": "798e02f9f4cbc91d41e6909429e20615cc2651ef997631407864c5999fc81e0a",
-    "mac": "b23518ca5e6658bac0cca4f8cc0e70286f8fdff7a63b5bf213552ca399b42f49"
+    "win": "287460b27b0c128d653fd79c591b0566a7eef4b9d0dcbcdd60db99a9384a319d",
+    "mac": "ffaaad91f57ceb4aef4417bc72c091b6775cb293f34f681e01faf34eadb59008"
   }
 }
