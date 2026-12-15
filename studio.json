@@ -1,15 +1,15 @@
 {
-  "version": "1.0.38",
+  "version": "1.0.39",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.38 — Kịch bản có Explorer, đổi máy tự đóng file, tile bấm được khi đang chạy.",
+  "notes": "Studio 1.0.39 — sửa lỗi giai_captcha, node If sửa được, node mới Chờ nhiều ảnh / Xóa app.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.38.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.38-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.39.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.39-arm64.dmg"
   },
   "sha256": {
-    "win": "c1a9fa4639d391858baff4479da7846f7454adeede446cbbc6fb1f16d89fc1e5",
-    "mac": "b1ab4e2af08c9bcb56c01258a43f3f58ea0404153c9ee8e49de4f16ae05108bc"
+    "win": "0949b86579fd77a406d0005adccb24214b797db9f7cb02c1fb580061ab2b581a",
+    "mac": "c2cb1891410a9e67dd7336703bfab4c78afa3607e27ec94a40dd0c969b67ebeb"
   }
 }
