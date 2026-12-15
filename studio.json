@@ -1,15 +1,15 @@
 {
-  "version": "1.0.39",
+  "version": "1.0.40",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.39 — sửa lỗi giai_captcha, node If sửa được, node mới Chờ nhiều ảnh / Xóa app.",
+  "notes": "Studio 1.0.40 — node Điều kiện nhiều nhánh, Gán biến không cần biểu thức, node cụt dừng kịch bản, dây sáng khi rê chuột.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.39.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.39-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.40.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.40-arm64.dmg"
   },
   "sha256": {
-    "win": "0949b86579fd77a406d0005adccb24214b797db9f7cb02c1fb580061ab2b581a",
-    "mac": "c2cb1891410a9e67dd7336703bfab4c78afa3607e27ec94a40dd0c969b67ebeb"
+    "win": "0edc88d46f62b35da9403b5deb925cb34a5936b80e7678d6e75b153a1c64ad5f",
+    "mac": "983302ba7762c0a89fefcff2c846abf4c51eb159deaefba4004b44e7f99af972"
   }
 }
