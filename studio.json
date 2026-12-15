@@ -1,15 +1,15 @@
 {
-  "version": "1.0.40",
+  "version": "1.0.41",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.40 — node Điều kiện nhiều nhánh, Gán biến không cần biểu thức, node cụt dừng kịch bản, dây sáng khi rê chuột.",
+  "notes": "Studio 1.0.41 — sửa chữ khoá dịch ở node Điều kiện, dây sáng khi bấm.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.40.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.40-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.41.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.41-arm64.dmg"
   },
   "sha256": {
-    "win": "0edc88d46f62b35da9403b5deb925cb34a5936b80e7678d6e75b153a1c64ad5f",
-    "mac": "983302ba7762c0a89fefcff2c846abf4c51eb159deaefba4004b44e7f99af972"
+    "win": "9510090e1fd37a9fec432b9150c683660fed48e73bdfc8498021b824d0986175",
+    "mac": "2d32399c88e74566db2d56574934cd7d1f7da6e1c41e8e0e7cb3b8114bb151e6"
   }
 }
