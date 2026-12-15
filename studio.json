@@ -1,15 +1,15 @@
 {
-  "version": "1.0.41",
+  "version": "1.0.42",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.41 — sửa chữ khoá dịch ở node Điều kiện, dây sáng khi bấm.",
+  "notes": "Studio 1.0.42 — dấu ! mở hướng dẫn từng node, tìm node trên canvas, thẻ node 3 dòng, hiện node Call và các node ẩn.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.41.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.41-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.42.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.42-arm64.dmg"
   },
   "sha256": {
-    "win": "9510090e1fd37a9fec432b9150c683660fed48e73bdfc8498021b824d0986175",
-    "mac": "2d32399c88e74566db2d56574934cd7d1f7da6e1c41e8e0e7cb3b8114bb151e6"
+    "win": "1311d7b33fb6f2812ba8fab9984baa4d44f6c40b72928c56ae382b159b077346",
+    "mac": "0ab9813f777fcc9f0aab5a9b1fb8e0c3253835bce2f53ecd137b899420d772e1"
   }
 }
