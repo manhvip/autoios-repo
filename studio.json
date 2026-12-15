@@ -1,15 +1,15 @@
 {
-  "version": "1.0.37",
+  "version": "1.0.38",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.37 — Console chọn nhiều máy, tự cuộn log; Device 1.0.10 dùng lại kết nối RFB.",
+  "notes": "Studio 1.0.38 — Kịch bản có Explorer, đổi máy tự đóng file, tile bấm được khi đang chạy.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.37.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.37-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.38.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.38-arm64.dmg"
   },
   "sha256": {
-    "win": "26c8e3d9ba531cd48e8309ddabb3bee1b11b2ffada85b31adb09fb6e0f0c4f5d",
-    "mac": "a9491563e4850af5b6abf3509882ba9ed710ef584a23d52e41672c70370679bc"
+    "win": "c1a9fa4639d391858baff4479da7846f7454adeede446cbbc6fb1f16d89fc1e5",
+    "mac": "b1ab4e2af08c9bcb56c01258a43f3f58ea0404153c9ee8e49de4f16ae05108bc"
   }
 }
