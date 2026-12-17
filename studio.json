@@ -1,15 +1,15 @@
 {
-  "version": "1.0.45",
+  "version": "1.0.46",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.45 — mở flow là vào màn hình Input (form nhập liệu) với nút Chạy / Sửa; tab Input để thiết kế ô nhập, giá trị thành biến khi chạy.",
+  "notes": "Studio 1.0.46 — flow mã hoá vẫn hiện Input để điền và chạy; giao diện Input mới (kéo thả ô, xem trước); nút Chạy/Input không che ô Tìm node.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.45.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.45-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.46.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.46-arm64.dmg"
   },
   "sha256": {
-    "win": "8615889a52932680b86e1f0d19af66ad71e2bb9058441298b0979e58e510d010",
-    "mac": "b3928461fbee59addaf45eb62ab6ae5341d8682ae620393fb86c6b0e52b8fdc3"
+    "win": "e2b1b78fa0dda466b9073d36b3462384240339ce12c405002b47b89903440ee2",
+    "mac": "943727165bd579335222552c16c6c6a3f2f463050642b62a04b711bde7ea3543"
   }
 }
