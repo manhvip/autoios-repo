@@ -3,7 +3,7 @@
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
   "notes": "Studio 1.0.48 — giao diện mới; flow mã hoá chạy không cần hỏi lại mật khẩu; sao lưu mang theo form Input; Chạy trong chế độ Sửa hiện Console và Biến.",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.10",
+  "recommendedDevice": "1.0.11",
   "downloads": {
     "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.48.exe",
     "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.48-arm64.dmg"
