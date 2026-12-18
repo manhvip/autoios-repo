@@ -1,15 +1,15 @@
 {
-  "version": "1.0.47",
+  "version": "1.0.48",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.47 — form Input của flow mã hoá lưu trong scripts_meta.json (không sinh file .inputs.json); giải mã xong về lại màn Input.",
+  "notes": "Studio 1.0.48 — giao diện mới; flow mã hoá chạy không cần hỏi lại mật khẩu; sao lưu mang theo form Input; Chạy trong chế độ Sửa hiện Console và Biến.",
   "minDevice": "1.0.9",
   "recommendedDevice": "1.0.10",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.47.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.47-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.48.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.48-arm64.dmg"
   },
   "sha256": {
-    "win": "af82273ebaa827d8480e02948c39aa66793b3e118d55b81166b30832a764ee56",
-    "mac": "0b7f02dbfe45627eded4d71bf0dfe231f727cc11fa43ad9b6a017c75c90bdb8c"
+    "win": "161664d52686cbd5acd5f976c96b1a7abf38a2e92f9957c74918957c9bfb6ab0",
+    "mac": "dd6ec9da11c67a4cddc54ce7531150ef05b65fc20fa5fa8cf70c73841564379f"
   }
 }
