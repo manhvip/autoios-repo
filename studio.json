@@ -1,15 +1,15 @@
 {
-  "version": "1.0.48",
+  "version": "1.0.49",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.48 — giao diện mới; flow mã hoá chạy không cần hỏi lại mật khẩu; sao lưu mang theo form Input; Chạy trong chế độ Sửa hiện Console và Biến.",
+  "notes": "Studio 1.0.49 — node Đổi thiết bị, Farm ô máy mới, tìm ảnh nhanh hơn; cần Device 1.0.12.",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.11",
+  "recommendedDevice": "1.0.12",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.48.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.48-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.49.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.49-arm64.dmg"
   },
   "sha256": {
-    "win": "161664d52686cbd5acd5f976c96b1a7abf38a2e92f9957c74918957c9bfb6ab0",
-    "mac": "dd6ec9da11c67a4cddc54ce7531150ef05b65fc20fa5fa8cf70c73841564379f"
+    "win": "780e1dc684fefceaa53033bc1fb65c964cc6d25c3362166e54e1af5309443c9d",
+    "mac": "f85a178984d31fc98cfabb58af795fbf937b96926746214f431ea18154637248"
   }
 }
