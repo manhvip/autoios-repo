@@ -1,15 +1,15 @@
 {
-  "version": "1.0.50",
+  "version": "1.0.51",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.50 — Farm hiện số liệu trực tiếp, spoof lockdown; cần Device 1.0.13.",
+  "notes": "Studio 1.0.51 — quay lại nội dung Studio 1.0.49 (node Đổi thiết bị, Farm ô máy mới); cần Device 1.0.14 (nội dung như 1.0.12).",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.13",
+  "recommendedDevice": "1.0.14",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.50.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.50-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.51.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.51-arm64.dmg"
   },
   "sha256": {
-    "win": "0d418317ea52ea52859bf977782eea60e0c65aff833fbe3eabd1527b70c63d0f",
-    "mac": "e556f65924b53db7544ab80f0e7d7601bb15066f4d59ca99cdd8e7798f6f2785"
+    "win": "8be2d50260a5d31af97e362fd12808472515f3df84f197355eca0ab5e55fbc84",
+    "mac": "6f5eb8e4b7ac9973156f162bebdcff19a514c3c7074f8498dbf664316442416a"
   }
 }
