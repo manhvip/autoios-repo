@@ -6,10 +6,10 @@ Codename: autoios
 Architectures: iphoneos-arm64
 Components: main
 Description: autoios jailbreak automation packages
-Date: Mon, 21 Dec 2026 15:37:36 UTC
+Date: Mon, 21 Dec 2026 17:26:28 UTC
 MD5Sum:
- b815befea82c621a6720cbcf16196495              692 Packages
- ba97c57b7686fdcd59dedcf4e44f9a96              452 Packages.gz
+ 516a86dff14e59c802f007e91b20419f              692 Packages
+ c1aafd529603d6b98f435185ae5576bd              452 Packages.gz
 SHA256:
- ddd134421777b93128e2aef0e3b68525aeb0960356e558b2c32aa6c50b684335              692 Packages
- 60211cd6c20b5472c5bd528b62b141605370406ca534b8f6774f64aad92c08fa              452 Packages.gz
+ fbf6bfeae761e1c815b4d22e34ceb86fdc8a1f15f28b5dd195fc92ebb270a454              692 Packages
+ 393e828247f9bee0344db6d0aa53d7efe10eb6ddab01c8ea0ebeb5dc56d6b8a4              452 Packages.gz

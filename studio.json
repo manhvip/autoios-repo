@@ -1,15 +1,15 @@
 {
-  "version": "1.0.54",
+  "version": "1.0.55",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.54 — node Proxy trong Flow khớp proxy hệ thống của iOSControl; cần Device 1.0.16.",
+  "notes": "Studio 1.0.55 — node Proxy trong Flow chỉnh lại; cần Device 1.0.17 (proxy hệ thống cài plist như IOSControl).",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.16",
+  "recommendedDevice": "1.0.17",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.54.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.54-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.55.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.55-arm64.dmg"
   },
   "sha256": {
-    "win": "190bed55cb0f67e86a5c7cc2ef7a8f1926639e5c0b9f679c80ca9d80d70d64a1",
-    "mac": "aff2118a59df1a9dc143b3959562a3e9fd4fc8af7b99adee0c96e9ab411df6d7"
+    "win": "26ffaf1b0bfe3c69318744efe1c107875d22d0b9e872f567375f4b46ca97b025",
+    "mac": "7dda6f748691d55ba90a383ec3b587683f8f79700ba1edfb5b69ef27930b31b5"
   }
 }
