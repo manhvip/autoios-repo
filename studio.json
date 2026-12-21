@@ -1,15 +1,15 @@
 {
-  "version": "1.0.52",
+  "version": "1.0.53",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.52 — cập nhật cùng Device 1.0.15 (đổi proxy xong khởi động lại configd như IOSControl).",
+  "notes": "Studio 1.0.53 — cập nhật cùng Device 1.0.16 (trace proxy hệ thống, restart configd sau khi đổi proxy).",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.15",
+  "recommendedDevice": "1.0.16",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.52.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.52-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.53.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.53-arm64.dmg"
   },
   "sha256": {
-    "win": "c30904e53f338ace4158e41bf916243dca9b9ad3e0550887203bf41e601ca2bd",
-    "mac": "b00314f2724b2eda43d6425b947998959d22a1471c9a63646a46cefad95efbb8"
+    "win": "01282f490d5a691eaade7592434b06faf7d5f9dccc216af3e6caef47418b39b1",
+    "mac": "4e8d2726d3d12f1e19df3111f55a2aa451404401451ef80429ecf131c92610e6"
   }
 }
