@@ -1,15 +1,15 @@
 {
-  "version": "1.0.55",
+  "version": "1.0.56",
   "url": "https://autoios.mxmmo.com/docs/cai-studio",
-  "notes": "Studio 1.0.55 — node Proxy trong Flow chỉnh lại; cần Device 1.0.17 (proxy hệ thống cài plist như IOSControl).",
+  "notes": "Studio 1.0.56 — cập nhật cùng Device 1.0.18 (daemon proxywatch cài proxy hệ thống).",
   "minDevice": "1.0.9",
-  "recommendedDevice": "1.0.17",
+  "recommendedDevice": "1.0.18",
   "downloads": {
-    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.55.exe",
-    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.55-arm64.dmg"
+    "win": "https://autoios.mxmmo.com/downloads/AIS-Setup-1.0.56.exe",
+    "mac": "https://autoios.mxmmo.com/downloads/AIS-1.0.56-arm64.dmg"
   },
   "sha256": {
-    "win": "26ffaf1b0bfe3c69318744efe1c107875d22d0b9e872f567375f4b46ca97b025",
-    "mac": "7dda6f748691d55ba90a383ec3b587683f8f79700ba1edfb5b69ef27930b31b5"
+    "win": "525675b7f8c20a36b1a6b5540680a334c3c721f557fd10cc59aa4ef0e71545b5",
+    "mac": "f9ebf1db6090a5ac0474ecd46b88ecd0ee10f37952904113a30898f0acd51434"
   }
 }

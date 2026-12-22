@@ -10,10 +10,10 @@ Replaces: com.manhvip.autoios-vnc
 Conflicts: com.manhvip.autoios-vnc
 Provides: com.manhvip.autoios-vnc
 Architecture: iphoneos-arm64
-Version: 1.0.17
-Installed-Size: 7708
-Filename: debs/com.manhvip.autoios_1.0.17_iphoneos-arm64.deb
-Size: 1980776
-MD5sum: 2de9dc8a6cae4abdb7d6217b38e51ca6
-SHA1: e0c697e34e7305fc2f876b345971eba7a0ac0160
-SHA256: c82aee2aab21dc474e11cdd57b4f604e793afd811e42ac5b37adbfd0f308cd92
+Version: 1.0.18
+Installed-Size: 7768
+Filename: debs/com.manhvip.autoios_1.0.18_iphoneos-arm64.deb
+Size: 1981588
+MD5sum: d5fa6155be5a3caed37473df594f4da3
+SHA1: aa058657c947d0946bbd8755347247a4db63f075
+SHA256: 7d2c9d93f7aeadc495b0026b70fdfc3fe0e8263c64bf220ffce61e558442f30b
